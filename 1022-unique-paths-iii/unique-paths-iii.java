@@ -20,11 +20,11 @@ class Solution{
 
 
     int path=0;
-
-    path+=dfs(grid,r-1,c,remaining-1); //up
-    path+=dfs(grid,r,c+1,remaining-1); //right
-    path+=dfs(grid,r+1,c,remaining-1); //down
-    path+=dfs(grid,r,c-1,remaining-1); //left
+    remaining--;
+    path+=dfs(grid,r-1,c,remaining); //up
+    path+=dfs(grid,r,c+1,remaining); //right
+    path+=dfs(grid,r+1,c,remaining); //down
+    path+=dfs(grid,r,c-1,remaining); //left
 
     grid[r][c]=temp;
 
