@@ -13,11 +13,10 @@ class Solution {
        for (int i=0;i<8;i++){
         int rk=king[0];
         int ck=king[1];
-        int found = 0;
-        while (found == 0 && rk < 8 && rk >= 0 && ck < 8 && ck >=0){
+        while ( rk < 8 && rk >= 0 && ck < 8 && ck >=0){
             if (grid[rk][ck]==2){
-                found=1;
                 list.add(new ArrayList<>(Arrays.asList(rk,ck)));
+                break;
             }
             rk+=r[i];
             ck+=c[i];
